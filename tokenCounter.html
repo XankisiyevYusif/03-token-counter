@@ -27,7 +27,20 @@
         <h2>Token Counter</h2>
         <p>Paste any English text below to estimate how many tokens it would consume when sent to an AI model.</p>
         <textarea id="inputText" rows="6" placeholder="Type or paste your text here..."></textarea>
-        <p id="result">Estimated tokens: 0</p>
+
+        <div id="stats">
+          <span id="stat-chars">Characters: 0</span>
+          <span id="stat-words">Words: 0</span>
+          <span id="stat-tokens">Estimated tokens: 0</span>
+        </div>
+
+        <div id="action-buttons">
+          <button id="save-btn" disabled>Save Snapshot</button>
+          <button id="clear-btn">Clear History</button>
+        </div>
+
+        <p id="max-tokens" style="display: none;"></p>
+        <ul id="history-list"></ul>
       </section>
     </main>
 
